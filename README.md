@@ -1,16 +1,14 @@
-## Hi there 👋
+# 🏗️ Claudia Figueroa | Portfolio Under Construction
 
-<!--
-**figalstack/figalstack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+¡Hola! Bienvenido a mi espacio profesional en GitHub. 
 
-Here are some ideas to get you started:
+Actualmente me encuentro configurando la infraestructura de este perfil e integrando los módulos de mi portafolio de **Data Science** y **Arquitectura de Sistemas**. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 Próximamente aquí encontrarás:
+- Proyectos de Análisis Exploratorio de Datos (EDA) utilizando Python (Pandas, NumPy, Seaborn).
+- Modelado y optimización de bases de datos relacionales con SQL.
+- Soluciones de arquitectura y gestión de innovación tecnológica.
+
+*«Estructurando las bases para proyectos escalables y sostenibles.»*
+---
+*Última actualización: Junio de 2026*

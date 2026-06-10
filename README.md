@@ -1,4 +1,4 @@
-# 🏗️ Claudia Figueroa | Portfolio Under Construction
+# 🏗️ Claudia Figueroa Gálvez| Portfolio Under Construction
 
 ¡Hola! Bienvenido a mi espacio profesional en GitHub. 
 
